@@ -1,10 +1,10 @@
 # Radio catalog policy — 2026-11-06
 
-The active catalog contains 18 distinct existing VRT stations, reduced from 627 entries. No non-VRT stations are retained. Station IDs, ordering, stream URLs and artwork references of retained entries are unchanged.
+The active catalog contains 18 distinct existing VRT stations, reduced from 627 entries. The default `stations.json` contains only VRT stations. The separate `stations-all.json` preserves the original 627-entry catalog for opt-in phone discovery. Station IDs, ordering, stream URLs and artwork references of retained entries are unchanged.
 
 Retained: Studio Brussel, UNTZ, Vuurland, Zware Gitaren/Bruut, De Tijdloze, De Jaren Nul; MNM and MNM Hits; the five Radio 2 regional feeds; Radio 2 Relax; Radio Bene; Ketnet Hits; Klara and Klara Continuo. This is a reduction of the existing music catalog, not an expansion to every VRT feed.
 
-The generic `radio-2` entry is removed because it mixed a malformed VRT URL with unrelated streams. Old Bene Bene and Unwind entries duplicate the retained Radio Bene and Radio 2 Relax services and are also removed. Retired IDs must never be reused. Audit rows and poster files for removed entries are removed from the active tree; Git history preserves the previous catalog.
+The generic `radio-2` entry is removed because it mixed a malformed VRT URL with unrelated streams. Old Bene Bene and Unwind entries duplicate the retained Radio Bene and Radio 2 Relax services and are also removed. Retired IDs must never be reused. The active stream audit remains VRT-only. All 627 original posters are retained under `posters/` for `stations-all.json`; filenames and image bytes match the original catalog.
 
 ## Source review
 

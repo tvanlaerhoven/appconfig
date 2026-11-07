@@ -21,5 +21,24 @@
     "android": {
       "enable": true
     }
+  },
+  "forecast": {
+    "preview": {
+      "enable": true,
+      "android": { "enable": true },
+      "ios": { "enable": true }
+    },
+    "purchase": {
+      "android": {
+        "enable": true
+      },
+      "ios": {
+        "enable": true
+      }
+    },
+    "regions": [
+      "BE",
+      "BE-q"
+    ]
   }
 }
