@@ -38,7 +38,11 @@
     },
     "regions": [
       "BE",
-      "BE-q"
+      "BE-q",
+      "NL",
+      "NL-q",
+      "DE-LU",
+      "DE-LU-q"
     ]
   }
 }
